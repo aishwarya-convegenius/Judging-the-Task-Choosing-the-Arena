@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="170" viewBox="0 0 640 170" role="img" font-family="Instrument Sans,Arial,sans-serif">
+<title>A big task split into steps with an input and an output for each step</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M1 1 6 4 1 7" fill="none" stroke="#8FA0FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="1" y="1" width="638" height="168" rx="16" fill="#0E1A4F" stroke="#2A3A8A"/>
+<g fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<rect x="16" y="50" width="104" height="64" rx="12" fill="rgba(255,255,255,0.04)" stroke="#5B76FF"/>
+<rect x="268" y="50" width="104" height="64" rx="12" fill="rgba(91,118,255,0.14)" stroke="#5B76FF"/>
+<rect x="520" y="50" width="104" height="64" rx="12" fill="rgba(255,255,255,0.04)" stroke="#5B76FF"/>
+<line x1="124" y1="82" x2="156" y2="82" stroke="#8FA0FF" marker-end="url(#a)"/>
+<line x1="236" y1="82" x2="264" y2="82" stroke="#8FA0FF" marker-end="url(#a)"/>
+<line x1="376" y1="82" x2="408" y2="82" stroke="#8FA0FF" marker-end="url(#a)"/>
+<line x1="488" y1="82" x2="516" y2="82" stroke="#8FA0FF" marker-end="url(#a)"/>
+<circle cx="196" cy="82" r="34" stroke="#5B76FF" fill="rgba(91,118,255,0.14)"/>
+<circle cx="448" cy="82" r="34" stroke="#5B76FF" fill="rgba(91,118,255,0.14)"/>
+</g>
+<g fill="#B8C4FF" font-size="12" font-weight="700" text-anchor="middle"><text x="68" y="40">INPUT</text><text x="320" y="40">OUTPUT, THEN INPUT</text><text x="572" y="40">OUTPUT</text></g>
+<g fill="#F6F4EF" font-size="14" font-weight="700" text-anchor="middle">
+<text x="68" y="87">Your notes</text><text x="320" y="87">Short list</text><text x="572" y="87">Final update</text>
+<text x="196" y="87" font-size="13">Step 1</text><text x="448" y="87" font-size="13">Step 2</text></g>
+<text x="320" y="148" fill="#AEB6D4" font-size="13" text-anchor="middle">Check each output before it becomes the next input.</text>
+</svg>

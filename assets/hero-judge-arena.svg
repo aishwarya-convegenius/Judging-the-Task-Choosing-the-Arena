@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="280" viewBox="0 0 560 280" role="img" font-family="Instrument Sans,Arial,sans-serif">
+<title>One task splits into three paths: AI helps, AI helps with checking, no AI</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M1 1 6 4 1 7" fill="none" stroke="#8FA0FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<g fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<rect x="14" y="100" width="130" height="80" rx="16" fill="rgba(91,118,255,0.14)" stroke="#5B76FF"/>
+<path d="M144 140 C190 140 190 50 250 50" stroke="#8FA0FF" marker-end="url(#a)"/>
+<path d="M144 140 L250 140" stroke="#8FA0FF" marker-end="url(#a)"/>
+<path d="M144 140 C190 140 190 230 250 230" stroke="#8FA0FF" marker-end="url(#a)"/>
+<rect x="254" y="22" width="290" height="56" rx="14" fill="rgba(255,255,255,0.04)" stroke="#5B76FF"/>
+<rect x="254" y="112" width="290" height="56" rx="14" fill="rgba(91,118,255,0.14)" stroke="#5B76FF"/>
+<rect x="254" y="202" width="290" height="56" rx="14" fill="rgba(243,171,49,0.08)" stroke="#F3AB31"/>
+</g>
+<text x="79" y="136" fill="#F6F4EF" font-size="17" font-weight="700" text-anchor="middle">Your task</text>
+<text x="79" y="158" fill="#AEB6D4" font-size="13" text-anchor="middle">How bad if wrong?</text>
+<g fill="#F6F4EF" font-size="16" font-weight="700"><text x="274" y="56">AI may help</text><text x="274" y="146">Help, then check closely</text><text x="274" y="236">Do not use AI</text></g>
+</svg>

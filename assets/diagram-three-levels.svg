@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="200" viewBox="0 0 640 200" role="img" font-family="Instrument Sans,Arial,sans-serif">
+<title>Three levels of AI help</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M1 1 6 4 1 7" fill="none" stroke="#8FA0FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="1" y="1" width="638" height="198" rx="16" fill="#0E1A4F" stroke="#2A3A8A"/>
+<text x="20" y="30" fill="#B8C4FF" font-size="14" font-weight="700">If the AI is wrong...</text>
+<line x1="20" y1="48" x2="620" y2="48" stroke="#8FA0FF" stroke-width="1.75" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="20" y="68" fill="#AEB6D4" font-size="12">small harm</text><text x="620" y="68" fill="#AEB6D4" font-size="12" text-anchor="end">serious harm</text>
+<g fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<rect x="20" y="82" width="184" height="100" rx="14" fill="rgba(91,118,255,0.08)" stroke="#5B76FF"/>
+<rect x="228" y="82" width="184" height="100" rx="14" fill="rgba(91,118,255,0.14)" stroke="#5B76FF"/>
+<rect x="436" y="82" width="184" height="100" rx="14" fill="rgba(243,171,49,0.08)" stroke="#F3AB31"/>
+<circle cx="112" cy="110" r="11" stroke="#8FA0FF"/><polyline points="107 110 111 114 118 106" stroke="#8FA0FF"/>
+<circle cx="320" cy="110" r="9" stroke="#8FA0FF"/><line x1="327" y1="117" x2="334" y2="124" stroke="#8FA0FF"/><polyline points="316 110 319 113 324 107" stroke="#8FA0FF"/>
+<circle cx="528" cy="110" r="11" stroke="#F3AB31"/><line x1="520" y1="102" x2="536" y2="118" stroke="#F3AB31"/>
+</g>
+<g fill="#F6F4EF" font-size="15" font-weight="700" text-anchor="middle">
+<text x="112" y="150">AI may help</text><text x="320" y="150">Help, then check</text><text x="528" y="150">Do not use AI</text></g>
+<g fill="#AEB6D4" font-size="12" text-anchor="middle">
+<text x="112" y="168">you can fix it</text><text x="320" y="168">check every fact</text><text x="528" y="168">use the real source</text></g>
+</svg>
